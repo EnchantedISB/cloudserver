@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .cols{
+            background-image: url("greybackground.webp");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .cols {
+            display: grid;
+            grid-template-rows: repeat(1,4fr);
+            gap: 6pxx;
+            place-content: center;
+        }
+        .col button{
+            width: 300px;
+            padding: 12px;
+            border-radius: 15px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            background-color: crimson;
+            color: beige;
+            border-color: beige;
+        }
+        .col p{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color:rgb(3, 25, 48);
+            place-content: center;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Server</title>
+</head>
+<body>
+    <h1 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Cloud Server</h1>
+    <h3 style = "font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Who are you?</h3>
+    <br>
+    <div class = "cols">
+    <div class = "col"><button>Nate</button>
+    <p>256 GB Remaining</p>
+    </div>
+    <br>
+    <div class = "col"><button>REDACT</button><p>256 GB Remaining</p></div>
+    <br>
+    <div class = "col"><button>REDACT</button><p>256 GB Remaining</p></div>
+    <br>
+    <div class = "col"><button>REDACT</button><p>256 GB Remaining</p></div>
+    </div>
+</body>
+</html>
